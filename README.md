@@ -1,3 +1,6 @@
+[![CI](https://github.com/amaljithkuttamath/attention-bench/actions/workflows/ci.yml/badge.svg)](https://github.com/amaljithkuttamath/attention-bench/actions/workflows/ci.yml)
+[![Python](https://img.shields.io/badge/python-3.11%2B-blue.svg)](https://www.python.org/)
+
 # attention-bench
 
 Benchmark different attention mechanisms head-to-head by training small transformer language models and comparing performance.
